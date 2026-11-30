@@ -19,3 +19,4 @@
 - [X] **Pertemuan 5** — SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN
 - [X] **Pertemuan 6** — Activity Diagram: Dari Skenario Ke Alur Aktivitas
 - [X] **Pertemuan 7** — Assesment
+- [X] **Pertemuan 7** — SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS

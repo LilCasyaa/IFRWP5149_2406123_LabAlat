@@ -20,3 +20,4 @@
 - [X] **Pertemuan 6** — Activity Diagram: Dari Skenario Ke Alur Aktivitas
 - [X] **Assesment** — 
 - [X] **Pertemuan 7** — SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
+- [X] **Pertemuan 8** — CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
